@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+:root { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #202938; }
+body { margin: 0; width: 410px; min-height: 500px; background: #f6f7fb; }
+.top { display:flex; align-items:center; gap:11px; padding:16px 18px; background:#fff; border-bottom:1px solid #e7eaf0; }
+.brand-mark { width:38px; height:38px; display:grid; place-items:center; border-radius:12px; color:#fff; font-weight:800; background:#3456d1; font-size:21px; }
+h1 { font-size:18px; margin:0; } .top p { margin:3px 0 0; color:#788294; font-size:11px; }
+.version { margin-left:auto; color:#8992a3; font-size:10px; }
+.notice { margin:12px 14px 8px; padding:9px 10px; background:#edf3ff; color:#334b7d; border-radius:8px; font-size:11px; line-height:1.45; }
+.tabs { display:flex; gap:4px; padding:0 12px 9px; overflow-x:auto; }
+.tab { border:0; background:transparent; color:#687386; padding:8px 10px; border-radius:7px; font-size:11px; cursor:pointer; white-space:nowrap; }
+.tab.active { color:#2446bd; background:#e8edff; font-weight:700; }
+form { padding:0 14px; }
+.panel { display:none; background:#fff; border:1px solid #e7eaf0; border-radius:10px; padding:14px; }
+.panel.active { display:block; }
+h2 { margin:0 0 13px; font-size:15px; }
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:11px 10px; }
+label { display:flex; flex-direction:column; gap:5px; color:#566174; font-size:10px; font-weight:600; min-width:0; }
+label.full { grid-column:1 / -1; }
+input, select { width:100%; min-width:0; border:1px solid #d8deea; border-radius:6px; padding:8px; font:inherit; font-size:12px; color:#202938; background:#fff; outline:none; }
+input:focus, select:focus { border-color:#536fe0; box-shadow:0 0 0 2px #536fe01c; }
+.warning { padding:9px; margin-bottom:12px; background:#fff4e6; color:#805016; border-radius:7px; font-size:10px; line-height:1.45; }
+.actions { display:flex; gap:8px; margin:12px 0 5px; }
+button { cursor:pointer; }
+.primary, .secondary { flex:1; border:0; border-radius:7px; padding:11px; font-size:12px; font-weight:700; }
+.primary { background:#3456d1; color:#fff; }
+.secondary { background:#e9edf6; color:#273b78; }
+.status { min-height:17px; margin:5px 2px; font-size:11px; color:#28633f; }
+.status.error { color:#b42318; }
+footer { padding:7px 16px 14px; color:#818a99; font-size:9px; line-height:1.5; }
+.clear { display:block; margin-top:5px; padding:0; border:0; background:transparent; color:#b42318; font-size:10px; text-decoration:underline; }
+
+.referee-card{border:1px solid #e4e8f0;border-radius:8px;padding:11px;margin-top:11px}.referee-card h3{margin:0 0 10px;font-size:12px;color:#34456e}

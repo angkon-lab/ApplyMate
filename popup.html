@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ApplyMate</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand-mark">A</div>
+    <div>
+      <h1>ApplyMate</h1>
+      <p>Your application profile · v2.0</p>
+    </div>
+    <span class="version">v1.0</span>
+  </header>
+
+  <div class="notice">
+    Your profile is saved locally in this browser. Check every field before submitting an application.
+  </div>
+
+  <nav class="tabs" aria-label="Profile sections">
+    <button class="tab active" data-tab="personal">Personal</button>
+    <button class="tab" data-tab="education">Education</button>
+    <button class="tab" data-tab="contact">Contact</button>
+    <button class="tab" data-tab="address">Address</button>
+    <button class="tab" data-tab="passport">Passport</button>
+    <button class="tab" data-tab="referees">Referees</button>
+  </nav>
+
+  <form id="profileForm">
+    <section class="panel active" id="panel-personal">
+      <h2>Personal information</h2>
+      <div class="grid">
+        <label>First name<input name="firstName" autocomplete="given-name" placeholder="As shown on official documents"></label>
+        <label>Middle name<input name="middleName" placeholder="Leave blank if none"></label>
+        <label>Family name / surname<input name="familyName" autocomplete="family-name"></label>
+        <label class="full">Full name (optional)<input name="fullName" autocomplete="name"></label>
+        <label>Date of birth<input name="dateOfBirth" type="date"></label>
+        <label>Gender
+          <select name="gender">
+            <option value="">Select</option><option>Male</option><option>Female</option><option>Other</option><option>Prefer not to say</option>
+          </select>
+        </label>
+        <label>Nationality<input name="nationality" placeholder="e.g. Bangladeshi"></label>
+        <label>Country of birth<input name="countryOfBirth"></label>
+        <label>Place of birth<input name="placeOfBirth"></label>
+        <label>Marital status<input name="maritalStatus"></label>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-education">
+      <h2>Education</h2>
+      <div class="grid">
+        <label>Current institution<input name="institution" placeholder="University / college"></label>
+        <label>Current degree / program<input name="degree" placeholder="e.g. BSc Computer Science"></label>
+        <label>Current major / field of study<input name="fieldOfStudy"></label>
+        <label>Current study year<input name="studyYear" placeholder="e.g. 1st year"></label>
+        <label>Current institution country<input name="institutionCountry"></label>
+        <label>Current GPA / grade<input name="currentGpa"></label>
+        <label>SSC school<input name="sscSchool"></label>
+        <label>SSC completion year<input name="sscYear"></label>
+        <label>SSC GPA<input name="sscGpa"></label>
+        <label>HSC college<input name="hscCollege"></label>
+        <label>HSC completion year<input name="hscYear"></label>
+        <label>HSC GPA<input name="hscGpa"></label>
+        <label>IELTS overall score<input name="ieltsOverall" placeholder="e.g. 6.0"></label>
+        <label>IELTS test date<input name="ieltsDate" type="date"></label>
+        <label>Other qualification<input name="otherQualification"></label>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-contact">
+      <h2>Contact information</h2>
+      <div class="grid">
+        <label>Email address<input name="email" type="email" autocomplete="email"></label>
+        <label>Phone number<input name="phone" type="tel" autocomplete="tel"></label>
+        <label>Alternative phone<input name="alternatePhone" type="tel"></label>
+        <label>Website / LinkedIn<input name="website" type="url" placeholder="https://"></label>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-address">
+      <h2>Address</h2>
+      <div class="grid">
+        <label class="full">Current full address<input name="currentAddress" autocomplete="street-address"></label>
+        <label>Current city<input name="currentCity" autocomplete="address-level2"></label>
+        <label>Current state / province<input name="currentState" autocomplete="address-level1"></label>
+        <label>Current postal code<input name="currentPostalCode" autocomplete="postal-code"></label>
+        <label>Current country<input name="currentCountry" autocomplete="country-name"></label>
+        <label class="full">Permanent address<input name="permanentAddress"></label>
+        <label>Permanent city<input name="permanentCity"></label>
+        <label>Permanent state / province<input name="permanentState"></label>
+        <label>Permanent postal code<input name="permanentPostalCode"></label>
+        <label>Permanent country<input name="permanentCountry"></label>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-passport">
+      <h2>Passport information</h2>
+      <div class="warning">Sensitive information: only save passport details if you are comfortable storing them in this browser profile. Avoid using ApplyMate on shared computers.</div>
+      <div class="grid">
+        <label>Passport number<input name="passportNumber" autocomplete="off"></label>
+        <label>Issuing country<input name="passportCountry"></label>
+        <label>Issue date<input name="passportIssueDate" type="date"></label>
+        <label>Expiry date<input name="passportExpiryDate" type="date"></label>
+        <label>Place of issue<input name="passportPlaceOfIssue"></label>
+        <label>National ID number (optional)<input name="nationalId" autocomplete="off"></label>
+      </div>
+    </section>
+
+
+    <section class="panel" id="panel-referees">
+      <h2>Referee information</h2>
+      <div class="warning">Only save referee details with their permission. Some portals require official institutional email addresses. Verify all details before submitting.</div>
+      <div class="referee-card">
+        <h3>Referee 1</h3><div class="grid">
+          <label>First name<input name="referee1FirstName" autocomplete="off"></label>
+          <label>Last name / family name<input name="referee1LastName" autocomplete="off"></label>
+          <label class="full">Institution / organization<input name="referee1Institution" autocomplete="off"></label>
+          <label class="full">Official email<input name="referee1Email" type="email" autocomplete="off"></label>
+        </div>
+      </div>
+      <div class="referee-card">
+        <h3>Referee 2</h3><div class="grid">
+          <label>First name<input name="referee2FirstName" autocomplete="off"></label>
+          <label>Last name / family name<input name="referee2LastName" autocomplete="off"></label>
+          <label class="full">Institution / organization<input name="referee2Institution" autocomplete="off"></label>
+          <label class="full">Official email<input name="referee2Email" type="email" autocomplete="off"></label>
+        </div>
+      </div>
+    </section>
+
+    <div class="actions">
+      <button type="submit" class="primary" id="saveBtn">Save profile</button>
+      <button type="button" class="secondary" id="fillBtn">Fill this page</button>
+    </div>
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+  </form>
+
+  <footer>
+    ApplyMate fills matching fields only. It does not submit forms, upload documents, or guarantee every website's field labels will be recognized.
+    <button type="button" id="clearBtn" class="clear">Delete saved profile</button>
+  </footer>
+  <script src="popup.js"></script>
+</body>
+</html>
